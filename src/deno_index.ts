@@ -32,4 +32,4 @@ async function handleRequest(req: Request): Promise<Response> {
 
 };
 
-Deno.serve({ port: 80 },handleRequest); 
+Deno.serve(handleRequest); 
